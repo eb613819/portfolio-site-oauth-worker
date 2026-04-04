@@ -89,17 +89,7 @@ These are encrypted at rest and never appear in your source code.
 
 ### 4. Deploy
 
-Either paste the Worker code directly into the Cloudflare dashboard editor and click Deploy, or use the Wrangler CLI:
-```bash
-npm install -g wrangler
-wrangler login
-wrangler deploy
-```
-
-Note: if deploying via CLI, environment variables still need to be set in the dashboard or via `wrangler secret put`:
-```bash
-wrangler secret put GITHUB_CLIENT_ID
-wrangler secret put GITHUB_CLIENT_SECRET
+Paste the Worker code directly into the Cloudflare dashboard editor and click Deploy.
 ```
 
 ## CORS
