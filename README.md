@@ -90,7 +90,6 @@ These are encrypted at rest and never appear in your source code.
 ### 4. Deploy
 
 Paste the Worker code directly into the Cloudflare dashboard editor and click Deploy.
-```
 
 ## CORS
 
